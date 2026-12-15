@@ -1,22 +1,17 @@
 import React from 'react'
+import {fetchPhotos} from './api/mediaApi'
 
 const App = () => {
   return (
-    <div>
-      <h1>0</h1>
-      <div>
-          <button onClick={() => {
-
-          }}>
-            Increment
-          </button>
-
-          <button onClick={() => {
-            
-          }}>
-            Decrement
-          </button>
-        </div>
+    <div className=''>
+      <button 
+      className='py-2 px-4 bg-amber-50 font-black rounded-xl mt-5 ml-5'
+      onClick={()=>{
+        fetchPhotos('cat');
+      }}
+      >
+        Click Me
+      </button>
     </div>
     
   )

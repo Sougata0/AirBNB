@@ -39,3 +39,14 @@ go to main file called "main.jsx"  then wrap the <App> like this :
 
 done for now
 ========================================
+
+folder structure : 1.api 2.components 3.pages inside src folder
+
+.env file outside src folder;
+store all the api 'keys' inside .env file
+
+inside api make a file call   "mediaApi.js"  
+  import axios from 'axios'
+  const UNSPLASH_KEY = import.meta.env.VITE_UNSPLASH_KEY
+  then make a function to fetch the api
+
