@@ -51,3 +51,36 @@ inside api make a file call   "mediaApi.js"
   then make a function to fetch the api
 
 ========================================
+
+come to store.js 
+//at first we will 
+import {configureStore} from '@reduxjs/toolkit'
+
+//then
+export const store = configureStore({
+  //inside this we will have all the reducers 
+  reducer:{
+
+  }
+})
+
+========================================
+into Slice...
+
+When creating a Redux slice:
+
+name → What feature am I managing?
+initialState → What data does this feature need?
+reducers → How can that data change?
+
+export all the properties inside reducer
+
+then export the reducer default
+
+and yes don't forget to import searchSlice in store.js
+
+========================================
+
+searchBar----
+
+use of useDispatch()............!!
