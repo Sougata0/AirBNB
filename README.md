@@ -50,3 +50,4 @@ inside api make a file call   "mediaApi.js"
   const UNSPLASH_KEY = import.meta.env.VITE_UNSPLASH_KEY
   then make a function to fetch the api
 
+========================================
